@@ -25,7 +25,7 @@ What started as a Raspberry Pi 5 dashboard for Pi-hole grew into a home security
 | [Home SOC](https://github.com/Nishant3108/SOC-Home-Lab) | Added Zeek and Suricata monitoring and brought the logs together in Grafana. |
 | [Detection validation](https://github.com/Nishant3108/SOC-Attack-Simulation-Lab) | Used a lab environment to find and close a monitoring blind spot. |
 
-## Research now
+## Research
 
 I’m an undergraduate research assistant in Purdue’s Applied Cryptography Research Lab. I study whether traffic padding makes websites harder to identify over Tor and how much extra bandwidth it takes.
 
